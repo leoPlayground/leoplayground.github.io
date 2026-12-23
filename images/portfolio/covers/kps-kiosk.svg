@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 200">
+  <path d="M0 0h360v200H0z" fill="#ffce32"/>
+  <g transform="rotate(9 180 100)">
+    <path d="M84 -10h192v44a6 6 0 0 1-6 6H90a6 6 0 0 1-6-6z" fill="#38352b"/>
+    <path d="M99 21h162" stroke="#111" stroke-width="8" stroke-linecap="round"/>
+    <path d="M118 25h138v149l-10-6-10 6-10-6-10 6-10-6-10 6-10-6-10 6-10-6-10 6-10-6-10 6-10-6-8 6z" fill="#e4ac11"/>
+    <path d="M110 21h140v146l-10-6-10 6-10-6-10 6-10-6-10 6-10-6-10 6-10-6-10 6-10-6-10 6-10-6-10 6z" fill="#fffdf2"/>
+    <path d="M110 24h140" stroke="#ccc7bb" stroke-width="6"/>
+    <g fill="#211f1c" font-family="sans-serif" text-anchor="middle">
+      <text x="180" y="54" font-size="15" font-weight="700">주차 요금 영수증</text>
+    </g>
+    <path d="M123 66h114m-114 45h114" stroke="#222" stroke-dasharray="3 3"/>
+    <path d="M125 78h42m36 0h32M125 89h30m58 0h22M125 100h36m34 0h40" stroke="#605e57" stroke-width="3"/>
+    <path d="M127 134h106" stroke="#262626" stroke-width="20" stroke-dasharray="1 1 2 3 4 1 1 2 4 3 1 2"/>
+  </g>
+</svg>
