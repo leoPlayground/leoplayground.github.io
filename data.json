@@ -593,9 +593,9 @@
     },
     {
       "id": 6,
-      "name": "KPS\n(Kakao Parking System)",
-      "description": "모빌리티 현장 운영을 위한 관리자 화면 개발에 참여했습니다.",
-      "role": "모빌리티 운영 플랫폼 개발",
+      "name": "카카오 주차 시스템",
+      "description": "관리자 화면 · 실시간 관제 시스템 · 주차 요금 사전 정산기",
+      "role": "KPS 운영 플랫폼 및 사전 정산기 개발",
       "isTeam": true,
       "isFeatured": true,
       "period": [
@@ -617,7 +617,8 @@
         "Admin UI"
       ],
       "evidence": [
-        "운영자가 상태를 확인하고 필요한 조치를 진행하는 화면 개발",
+        "주차장 관리자 화면과 실시간 관제 시스템 개발",
+        "출차 전 주차 요금을 결제하는 사전 정산기 개발",
         "로그와 상태 정보를 읽기 쉽게 정리하는 운영 UI 개선",
         "권한과 운영 요청 변화에 맞춘 화면/데이터 연동 작업"
       ]
@@ -660,8 +661,8 @@
     },
     {
       "id": 9,
-      "name": "KPS Kiosk",
-      "description": "현장 결제와 운영 환경에서 안정적으로 동작하는 화면 개발",
+      "name": "KPS 사전 정산기",
+      "description": "출차 전 주차 요금 결제와 기기 운영 화면 개발",
       "webUrl": "",
       "isTeam": true,
       "isFeatured": false,

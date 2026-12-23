@@ -1,4 +1,3 @@
-export const prefix =
-  process.env.NEXT_PUBLIC_GITHUB_PAGES === "true"
-    ? "https://leoplayground.github.io/react-resume"
-    : "";
+export const prefix = process.env.NEXT_PUBLIC_BASE_PATH || "";
+export const siteUrl = "https://leoplayground.github.io" + prefix;
+export const asset = (name: string) => prefix + "/images/portfolio/" + name;

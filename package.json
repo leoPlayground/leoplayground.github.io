@@ -1,8 +1,8 @@
 {
-  "name": "resume",
+  "name": "leoplayground.github.io",
   "version": "0.1.0",
   "private": true,
-  "gh-pages": "https://leoplayground.github.io/react-resume/",
+  "homepage": "https://leoplayground.github.io/",
   "scripts": {
     "dev": "next dev",
     "start": "next dev",

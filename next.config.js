@@ -1,8 +1,9 @@
 /** @type {import('next').NextConfig} */
-const isGithubPages = true;
+const basePath = (process.env.NEXT_PUBLIC_BASE_PATH || "").replace(/\/+$/, "");
 const nextConfig = {
   reactStrictMode: true,
-  basePath: isGithubPages ? "/react-resume" : "",
+  basePath,
+  env: { NEXT_PUBLIC_BASE_PATH: basePath },
   trailingSlash: true,
   images: {
     unoptimized: true,
@@ -20,9 +21,5 @@ const nextConfig = {
     return config;
   },
 };
-
-if (isGithubPages) {
-  nextConfig.assetPrefix = "https://leoplayground.github.io/react-resume";
-}
 
 module.exports = nextConfig;
