@@ -6,7 +6,6 @@ import { asset, siteUrl } from "@/config/config";
 
 export const links = {
   email: "magicsm23@gmail.com",
-  github: "https://github.com/leoPlayground",
   linkedin: "https://www.linkedin.com/in/leoplayground/",
   medimeet: "https://medimeet.co.kr/",
   rx: "https://medimeet.co.kr/solutions/rx-agent/",
@@ -35,10 +34,10 @@ export function Meta({
         siteName: "Leo Park",
         images: [
           {
-            url: siteUrl + "/images/portfolio/share.png",
+            url: siteUrl + "/images/portfolio/share.png?v=2",
             width: 1200,
             height: 630,
-            alt: "Leo Park · 박성민",
+            alt: "메디밋 창업자이자 개발자 박성민 · Leo Park",
           },
         ],
       }}
@@ -63,9 +62,9 @@ export function Layout({ children }: { children: ReactNode }) {
         본문 바로가기
       </a>
       <header className="wrap header" id="top">
-        <Link href="/" className="brand" aria-label="Leo Park 홈">
+        <Link href="/" className="brand" aria-label="박성민 · Leo Park 홈">
           <span aria-hidden="true" />
-          leoPlayground
+          박성민
         </Link>
         <nav aria-label="주요 메뉴">
           {Object.entries({ work: "프로젝트", about: "소개" }).map(
@@ -93,8 +92,8 @@ export function Layout({ children }: { children: ReactNode }) {
             <h2>이야기 나눠요.</h2>
             <div>
               <p>
-                함께 만들고 싶은 제품이 있거나 제 작업이 궁금하다면 편하게 메일
-                주세요.
+                함께 풀어보고 싶은 문제가 있거나 메디밋과의 협업이 궁금하시면
+                편하게 메일 주세요.
               </p>
               <a className="email" href={"mailto:" + links.email}>
                 {links.email} <span aria-hidden="true">↗</span>
@@ -103,7 +102,6 @@ export function Layout({ children }: { children: ReactNode }) {
           </div>
           <div className="foot">
             <div>
-              <Out href={links.github}>GitHub</Out>
               <Out href={links.linkedin}>LinkedIn</Out>
               <Out href={links.medimeet}>Medimeet</Out>
             </div>

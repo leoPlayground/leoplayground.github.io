@@ -107,13 +107,13 @@ nav,
   height: 94px;
 }
 .brand {
-  font: 700 23px/1 var(--en);
+  font: 750 22px/1 var(--kr);
   letter-spacing: -0.06em;
   gap: 10px;
 }
 .brand span {
-  width: 25px;
-  height: 25px;
+  width: 22px;
+  height: 22px;
   background: var(--accent);
   clip-path: polygon(0 0, 35% 0, 35% 65%, 100% 65%, 100% 100%, 0 100%);
 }
@@ -172,7 +172,8 @@ nav a[aria-current] {
 }
 .lead p {
   font-size: clamp(18px, 1.47vw, 21px);
-  max-width: 23em;
+  max-width: 24.5em;
+  text-wrap: pretty;
   letter-spacing: -0.032em;
   line-height: 1.62;
   color: #50534b;
@@ -192,13 +193,16 @@ nav a[aria-current] {
   text-underline-offset: 5px;
 }
 .profiles {
-  gap: 26px;
   margin-top: 21px;
-  font: 550 17px/1 var(--en);
+  font-size: 17px;
+  font-weight: 650;
   letter-spacing: -0.03em;
 }
-.profiles .out {
+.profiles span,
+.listing span {
+  font: 400 22px/1 var(--en);
   color: var(--red);
+  margin-left: 0.42em;
 }
 .album {
   width: 100%;
@@ -397,7 +401,6 @@ h2 {
 .listing a {
   font-size: 16px;
   font-weight: 600;
-  gap: 12px;
 }
 .projects {
   list-style: none;
@@ -405,46 +408,21 @@ h2 {
 }
 .project {
   display: grid;
-  grid-template-columns: 50px 1.06fr 1.94fr 105px 34px;
+  grid-template-columns: 1.06fr 1.94fr 105px 34px;
   gap: 23px;
   align-items: center;
-  padding: 24px 0;
+  padding: 28px 0;
   border-bottom: 1px solid var(--rule);
 }
-.symbol {
-  width: 48px;
-  height: 48px;
-  display: grid;
-  place-items: center;
-  border-radius: 11px;
-  background: #eae8de;
-  color: #353734;
-  font: 700 16px/1 var(--en);
-  letter-spacing: -0.045em;
+.featured .project {
+  grid-template-columns: 1fr 1.85fr 34px;
+  padding: 32px 0;
 }
-.item-medimeet .symbol {
-  background: white;
-  border: 1px solid #e6e5dd;
+.featured .project > strong {
+  font-size: clamp(23px, 2vw, 29px);
 }
-.item-kps .symbol,
-.item-kps-kiosk .symbol {
-  background: #ffcf30;
-  font-size: 26px;
-}
-.item-incheon-airport .symbol {
-  background: #ff6036;
-  color: #1b1c1a;
-  font-size: 23px;
-}
-.item-caretoc .symbol {
-  background: #d4e9ff;
-  color: #164997;
-  font-size: 21px;
-}
-.item-earln .symbol {
-  background: #1c3848;
-  color: #fff;
-  font-size: 23px;
+.featured .desc {
+  font-size: clamp(17px, 1.4vw, 20px);
 }
 .project > strong {
   font-weight: 680;
@@ -468,7 +446,11 @@ h2 {
 }
 .go {
   justify-self: end;
-  font: 400 24px var(--en);
+  font: 400 26px/1 var(--en);
+  transition: transform 0.2s;
+}
+.project:is(:hover, :focus-visible) .go {
+  transform: translateX(4px);
 }
 .now {
   background: #e7eee9;
@@ -514,6 +496,7 @@ h2 {
 .nowText > p:not(.category) {
   margin-top: 23px;
   max-width: 25em;
+  text-wrap: pretty;
 }
 .underline,
 .caseLinks a {
@@ -608,6 +591,7 @@ footer :focus-visible {
 .contact p {
   color: #e6ece3;
   max-width: 26em;
+  text-wrap: pretty;
 }
 .email {
   font: 500 clamp(28px, 3.55vw, 50px) / 1.25 var(--en);
@@ -683,47 +667,40 @@ footer :focus-visible {
   gap: 8px;
   padding: 0 0 24px;
 }
-.grid .symbol {
+.cover {
+  display: grid;
+  place-items: center;
   width: 100%;
-  height: auto;
-  aspect-ratio: 1.82;
-  border-radius: 2px;
-  font-size: clamp(32px, 5vw, 60px);
+  aspect-ratio: 1.8;
   margin-bottom: 12px;
   overflow: hidden;
+  position: relative;
+  background: #eae9e1;
 }
-.grid .symbol img {
-  width: 22%;
-}
-.grid .symbol .thumb {
+.cover img {
+  position: absolute;
   width: 100%;
   height: 100%;
   object-fit: cover;
 }
-.grid .item-medimeet .symbol .thumb {
+.item-medimeet .cover img {
   object-position: center 26%;
 }
-.grid .item-caretoc .symbol .thumb {
-  width: 42%;
-  height: auto;
-  align-self: start;
-  margin-top: 7%;
+.item-caretoc .cover {
+  background: #dce9f5;
 }
-.grid .symbol .mini {
+.item-caretoc .cover img {
+  width: 43%;
+  height: auto;
+  top: 10%;
+}
+.mini {
   width: 75%;
   container-type: inline-size;
   transform: rotate(-5deg);
 }
-.grid .symbol .ticket {
+.mini .ticket {
   box-shadow: 0 3px 9px #14141426;
-}
-.grid .item-incheon-airport .symbol,
-.grid .item-kps .symbol {
-  background: #eae9e1;
-}
-.grid .item-kps-kiosk .symbol {
-  background: #242424;
-  color: #ffcf30;
 }
 .grid > li > .project > strong {
   max-width: 85%;
@@ -804,8 +781,7 @@ footer :focus-visible {
 .prose li {
   margin-bottom: 9px;
 }
-.prose li,
-.technology {
+.prose li {
   font-size: 17px;
   color: #444b44;
 }
@@ -862,7 +838,7 @@ footer :focus-visible {
   }
   .project {
     gap: 17px;
-    grid-template-columns: 48px 1fr 1.5fr 86px 30px;
+    grid-template-columns: 1fr 1.5fr 86px 30px;
   }
   .project > strong {
     font-size: 20px;
@@ -937,35 +913,32 @@ footer :focus-visible {
   .bar {
     margin-top: 14px;
   }
-  .project {
-    grid-template-columns: 45px 1fr auto 26px;
+  .project,
+  .featured .project {
+    grid-template-columns: 1fr auto 26px;
     grid-template-rows: auto auto;
-    row-gap: 4px;
-    column-gap: 15px;
-    padding: 21px 0;
+    gap: 5px 12px;
+    padding: 23px 0;
   }
-  .symbol {
-    grid-row: 1/3;
-    width: 45px;
-    height: 45px;
-  }
-  .project > strong {
-    font-size: 20px;
+  .project > strong,
+  .featured .project > strong {
+    font-size: 21px;
     line-height: 1.35;
   }
-  .desc {
-    grid-column: 2/4;
+  .desc,
+  .featured .desc {
+    grid-column: 1/3;
     grid-row: 2;
-    font-size: 15px;
+    font-size: 16px;
     line-height: 1.5;
   }
   .years {
     font-size: 13px;
-    grid-column: 3/4;
+    grid-column: 2;
     grid-row: 1;
   }
   .go {
-    grid-column: 4;
+    grid-column: 3;
     grid-row: 1/3;
   }
   .listing {
@@ -1029,7 +1002,7 @@ footer :focus-visible {
   .grid .project > strong {
     max-width: none;
   }
-  .grid .symbol {
+  .cover {
     margin-bottom: 3px;
   }
   .sub.about h1 {
@@ -1083,7 +1056,6 @@ footer :focus-visible {
   }
   .profiles {
     font-size: 16px;
-    gap: 22px;
     margin-top: 10px;
   }
   .lead p {
@@ -1100,29 +1072,25 @@ footer :focus-visible {
     font-size: 14px;
     gap: 4px;
   }
-  .symbol {
-    width: 38px;
-    height: 38px;
-    font-size: 13px;
-    border-radius: 9px;
-  }
-  .project {
-    grid-template-columns: 38px 1fr 24px;
-    gap: 4px 12px;
+  .project,
+  .featured .project {
+    grid-template-columns: 1fr 24px;
+    gap: 6px 12px;
   }
   .years {
     display: none;
   }
   .go {
-    grid-column: 3;
-    font-size: 20px;
+    grid-column: 2;
+    font-size: 22px;
   }
-  .desc {
-    grid-column: 2/3;
-    font-size: 14px;
+  .desc,
+  .featured .desc {
+    grid-column: 1;
+    font-size: 15px;
   }
   .project > strong {
-    font-size: 19px;
+    font-size: 20px;
   }
   .grid .project > strong {
     font-size: 17px;
@@ -1173,6 +1141,9 @@ footer :focus-visible {
   }
   .grid {
     grid-template-columns: 1fr;
+  }
+  .listing h2 {
+    font-size: 22px;
   }
   .listing a {
     font-size: 13px;

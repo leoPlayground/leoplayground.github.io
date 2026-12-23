@@ -13,8 +13,8 @@ export default function Work({ all }: { all: Listing[] }) {
   return (
     <div className="wrap sub">
       <Meta
-        title="작업 | Leo Park"
-        description="의료, 모빌리티, 물류, 커머스, 교육 분야에서 참여한 프로젝트와 담당 업무입니다."
+        title="프로젝트 | 박성민 · Leo Park"
+        description="메디밋과 케어톡RX, 카카오 주차 시스템, 인천공항 주차대행 예약 등 박성민이 기획하거나 개발한 프로젝트를 소개합니다."
         path="/work/"
       />
       <h1>

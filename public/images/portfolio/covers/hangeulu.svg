@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 200">
+  <path fill="#ebbaa0" d="M0 0h360v200H0z"/>
+  <g transform="rotate(-8 180 100)">
+    <rect x="54" y="27" width="264" height="168" fill="#c3896f"/>
+    <path d="M47 21h263v168H47z" fill="#fff9e9"/>
+    <path d="M63 66h230v76H63zM139 66v76m77-76v76" stroke="#dc754f" fill="none"/>
+    <path d="M63 104h230M101 66v76m76-76v76m77-76v76" stroke="#dc754f" fill="none" stroke-dasharray="2 3"/>
+    <g font-family="sans-serif" font-weight="600" font-size="55" text-anchor="middle">
+      <text x="101" y="123" fill="#223b36">한</text>
+      <text x="177" y="123" fill="#223b36">글</text>
+    </g>
+    <path d="M63 45h42m-42 118h105" stroke="#dc754f" stroke-width="2"/>
+  </g>
+  <g transform="rotate(40 271 70)">
+    <path d="M258-60h24V96l-12 26-12-26z" fill="#edc588"/>
+    <path d="M258-60h24V96h-24" fill="#f8c12e"/>
+    <path d="M258-60h7V96h-7" fill="#ffed85"/>
+    <path d="M275-60h7V96h-7" fill="#da7c20"/>
+    <path d="m265 111 5 11 5-11" fill="#212523"/>
+  </g>
+</svg>

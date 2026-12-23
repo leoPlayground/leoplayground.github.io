@@ -98,7 +98,7 @@ export default function Detail({
   return (
     <article className="wrap sub detailPage">
       <Meta
-        title={p.title + " | Leo Park"}
+        title={p.title + " | 박성민 · Leo Park"}
         description={p.short}
         path={"/work/" + p.slug + "/"}
       />
@@ -119,12 +119,6 @@ export default function Detail({
               <li key={t}>{t}</li>
             ))}
           </ul>
-          {p.tech.length > 0 && (
-            <>
-              <h2>사용한 기술</h2>
-              <p className="technology">{p.tech.join(" · ")}</p>
-            </>
-          )}
           <div className="caseLinks">
             {kps && <Link href="/work/kps-kiosk/">사전 정산기 개발 보기</Link>}
             {kiosk && <Link href="/work/kps/">KPS 전체 보기</Link>}
@@ -145,7 +139,7 @@ export default function Detail({
         <Artwork slug={p.slug} />
       </div>
       <Link href="/work/" className="underline">
-        다른 작업 보기
+        다른 프로젝트 보기
       </Link>
     </article>
   );
